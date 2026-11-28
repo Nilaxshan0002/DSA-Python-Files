@@ -1,0 +1,47 @@
+class queue:
+    def __init__(self, k):
+        self.k = k
+        self.queue = [None] * k
+        self.head = self.tail = -1
+        
+    def enqueue(self, data):
+        if self.tail == self.k - 1:
+            print("The Queue is Full")
+        elif self.head == -1:
+            self.head = 0
+            self.tail = 0
+            self.queue[self.tail] = data
+        else:
+            self.tail = self.tail + 1
+            self.queue[self.tail] = data
+            
+    def dequeue(self):
+        if self.head == -1:
+            print("Queue is empty")
+        elif self.head == self.tail:
+            temp = self.queue[self.head]
+            self.head = -1
+            self.tail = -1
+            return temp
+        else:
+            temp = self.queue[self.head]
+            self.head = self.head + 1
+            return temp
+                
+    def printQueue(self):
+        if self.head == -1:
+            print("No Values")
+        else:
+            for i in range(self.head, self.tail + 1):
+                print(self.queue[i], end=" ")
+            print()
+                
+object = queue(5)
+object.enqueue(10)
+object.enqueue(20)
+object.enqueue(30)
+object.enqueue(40)
+object.enqueue(50)
+
+print("Queue:")
+object.printQueue()

@@ -1,0 +1,36 @@
+def push(stack, item):
+    stack.append(item)
+    print(item)
+    
+def create_stack():
+    stack = []
+    return stack
+    
+def isempty(stack):
+    return len(stack) == 0
+    
+def pop(stack):
+    if(isempty(stack)):
+        return "Stack is empty"
+    return stack.pop()
+
+stack = create_stack()
+push(stack, str(10))
+push(stack, str(20))
+push(stack, str(30))
+
+print("Remove item: "+pop(stack))
+print("------")
+print("After Remove Item: "+ str(stack))
+
+push(stack, str(50))
+push(stack, str(100))
+push(stack, str(1))
+
+print("Remove item: "+pop(stack))
+print("Remove item: "+pop(stack))
+print("Remove item: "+pop(stack))
+
+
+print("------")
+print("After Remove Item: "+ str(stack))

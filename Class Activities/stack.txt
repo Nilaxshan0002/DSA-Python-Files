@@ -1,0 +1,176 @@
+def push(stack, item):
+    stack.append(item)
+    print(item)
+    
+def create_stack():
+    stack = []
+    return stack
+    
+stack = create_stack()
+push(stack, str(10))
+push(stack, str(50))
+push(stack, str(1000))
+
+
+
+
+
+
+
+def push(stack, item):
+    stack.append(item)
+    print(item)
+    
+def create_stack():
+    stack = []
+    return stack
+    
+def isempty(stack):
+    return len(stack) == 0
+    
+def pop(stack):
+    if(isempty(stack)):
+        return "Stack is empty"
+    return stack.pop()
+
+stack = create_stack()
+push(stack, str(10))
+push(stack, str(50))
+push(stack, str(1000))
+push(stack, str(1500))
+push(stack, str(1550))
+push(stack, str(150))
+
+print("Remove item: "+pop(stack))
+print("Remove item: "+pop(stack))
+print("Remove item: "+pop(stack))
+print("Remove item: "+pop(stack))
+print("Remove item: "+pop(stack))
+print("Remove item: "+pop(stack))
+print("Remove item: "+pop(stack))
+print("------")
+print("After Remove Item: "+ str(stack))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+def push(stack, item):
+    stack.append(item)
+    print(item)
+    
+def create_stack():
+    stack = []
+    return stack
+    
+def isempty(stack):
+    return len(stack) == 0
+    
+def pop(stack):
+    if(isempty(stack)):
+        return "Stack is empty"
+    return stack.pop()
+
+stack = create_stack()
+push(stack, str(10))
+push(stack, str(20))
+push(stack, str(30))
+
+print("Remove item: "+pop(stack))
+print("------")
+print("After Remove Item: "+ str(stack))
+
+push(stack, str(50))
+push(stack, str(100))
+push(stack, str(1))
+
+print("Remove item: "+pop(stack))
+print("Remove item: "+pop(stack))
+print("Remove item: "+pop(stack))
+
+
+print("------")
+print("After Remove Item: "+ str(stack))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+class queue():
+    def __init__(self, k):
+        self. k = k
+        self.queue = [None]*k
+        self.head = self.tail = -1
+        
+    def enqueue(self, data):
+        if(self.tail == self.k -1):
+            print("The Queue is Full")
+        elif (self.head == -1):
+            self.head = 0
+            self.tail =0
+            self.queue[self.tail] = data
+        else:
+            self.tail = self.tail+1
+            self.queue[self.tail] = data
+            
+        def dequeue(self):
+            if(self,head == -1):
+                print("Queue is empty")
+            elif(self.head == self.tail):
+                temp = self.queue[self.head]
+                self.head = -1
+                self.tail = -1
+                return temp
+            else:
+                temp = self.queue[self.head]
+                self.head = self.head +1
+                return temp
+                
+        def printQueue(self):
+            if(self.head ==-1):
+                print("No Values")
+            else:
+                for i in range(self.head. self.tail +1):
+                    print(self.queue[i], end ="")
+                print()
+                
+object = queue(5)
+object.enqueue(10)
+object.enqueue(20)
+object.enqueue(30)
+object.enqueue(40)
+object.enqueue(50)
+
+print("Queue:")
+object.printQueue()
+
+
+
+
+
